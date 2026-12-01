@@ -10,7 +10,7 @@ I find these gaps with a watcher I built that checks every new model that gets p
 |---|---|---|---|
 | [#1710](https://github.com/ml-explore/mlx-lm/pull/1710) | ml-explore/mlx-lm | Adds Muse Glimmer text model support, so Glimmer loads and runs in mlx-lm | Merged into Apple's MLX, Aug 25 2026 |
 | [#2128](https://github.com/ml-explore/mlx-lm/pull/2128) | ml-explore/mlx-lm | qwen4_exp: accepts the indexed_attention layer type that transformers now writes for Qwen 4, so those configs load instead of crashing | Submitted Nov 30 2026, in review |
-| [#2856](https://github.com/Neywa-Labs/mlx-vlm/pull/2856) | Neywa-Labs/mlx-vlm | Same indexed_attention fix for the vision language side | Submitted Nov 30 2026, in review |
+| [#2856](https://github.com/Neywa-Labs/mlx-vlm/pull/2856) | Neywa-Labs/mlx-vlm | Same indexed_attention fix for the vision language side | Merged into mlx-vlm, Nov 30 2026 |
 | ERNIE 5.5 | ml-explore/mlx-lm | Support for Baidu's ERNIE 5.5, a 300 billion parameter model | Built and tested, coming next |
 
 ## How each one is checked
